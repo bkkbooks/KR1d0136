@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR1d0136/v1
+canonical_location: https://kanripo.org/bkk/KR1d0136/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 明堂制度論一卷
+  identifiers:
+    krp: KR1d0136
+  tags:
+    kr-categories: KR1d
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1d0136.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR1d0136_001.yaml, hash: 'sha256:c78a0fc8367ed14da05f73906f68990ccce079cb89bb79f7c6e9f3ee1f44ca5b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1d0136_001.markers.yaml, hash: 'sha256:fad91455a73a9eb94f435f1dc7a37bdff5751f8b0cb1a251645b8f7c907e45a1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1d0136_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 2368
+  label: 明堂制度論
+  type: section
+  level: 1
+hash: sha256:56fed8a2afc5536f847411044341983b6e855138c2b61b4936cacfce42824d0f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
