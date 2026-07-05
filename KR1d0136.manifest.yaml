@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1d0136_001.yaml, hash: 'sha256:c78a0fc8367ed14da05f73906f68990ccce079cb89bb79f7c6e9f3ee1f44ca5b'}
+  - {seq: 1, filename: KR1d0136_001.yaml, hash: 'sha256:2c2fd0259d4019611c77d24e55728145dcc29ec90d6215d5dd3abdb7f53b057f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1d0136_001.markers.yaml, hash: 'sha256:fad91455a73a9eb94f435f1dc7a37bdff5751f8b0cb1a251645b8f7c907e45a1'}
+  - {seq: 1, role: markers, filename: assets/KR1d0136_001.markers.yaml, hash: 'sha256:8a01bbcce5ba8434342467826cfbbcbdafe779771a8381fc49832bab465f449f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 明堂制度論
   type: section
   level: 1
-hash: sha256:56fed8a2afc5536f847411044341983b6e855138c2b61b4936cacfce42824d0f
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:40f368e1aff8bc91b613daed2305ccb28c126a759ce3209c7f7077914f23d4f0
