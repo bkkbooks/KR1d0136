@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1d0136/v1
 canonical_location: https://kanripo.org/bkk/KR1d0136/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 明堂制度論一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1d0136_001.yaml, hash: 'sha256:2c2fd0259d4019611c77d24e55728145dcc29ec90d6215d5dd3abdb7f53b057f'}
+  - {seq: 1, filename: KR1d0136_001.yaml, hash: 'sha256:044234fe6ace29d545e38237f58cc5b4fbef34d260448119fbfab857c41e810b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1d0136_001.markers.yaml, hash: 'sha256:8a01bbcce5ba8434342467826cfbbcbdafe779771a8381fc49832bab465f449f'}
+  - {seq: 1, role: markers, filename: assets/KR1d0136_001.markers.yaml, hash: 'sha256:878930a305fc24a9cddc639bb930fdc1093624a39af1094d05a4d49e5c97d652'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 明堂制度論
   type: section
   level: 1
-hash: sha256:40f368e1aff8bc91b613daed2305ccb28c126a759ce3209c7f7077914f23d4f0
+hash: sha256:1ef4f1781f6c3a42529b992cdd2ecbdfcaa107cbb27e81c4f84cebf46ec5932a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
